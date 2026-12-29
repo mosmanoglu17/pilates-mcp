@@ -1,0 +1,25 @@
+{
+  "name": "pilates-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "pilatesrehberi.com ve pilatesstudios.uk için herkese açık MCP sunucusu (stüdyo arama, talep/kayıt taslağı, stüdyo hesabı)",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "test": "tsx --test scripts/*.test.ts"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.1.0",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
